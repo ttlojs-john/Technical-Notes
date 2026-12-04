@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Cilium Tetragon versus Shirudo</title>
+  <desc id="desc">Comparison between human-authored Tetragon policy flow and AI-agent-generated Shirudo defense code flow.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.7"/>
+    </pattern>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#34d399"/>
+    </marker>
+    <style>
+      .bg { fill: #020617; }
+      .title { fill: #f8fafc; font: 700 42px 'Inter', 'Noto Sans KR', Arial, sans-serif; }
+      .subtitle { fill: #94a3b8; font: 500 21px 'Inter', 'Noto Sans KR', Arial, sans-serif; }
+      .panel-title { fill: #f8fafc; font: 700 28px 'Inter', 'Noto Sans KR', Arial, sans-serif; }
+      .box-title { fill: #f8fafc; font: 700 22px 'Inter', 'Noto Sans KR', Arial, sans-serif; }
+      .box-sub { fill: #cbd5e1; font: 500 16px 'Inter', 'Noto Sans KR', Arial, sans-serif; }
+      .tiny { fill: #94a3b8; font: 500 14px 'Inter', 'Noto Sans KR', Arial, sans-serif; }
+      .panel-left { fill: rgba(8,51,68,0.25); stroke: #22d3ee; stroke-width: 2; rx: 22; }
+      .panel-right { fill: rgba(6,78,59,0.25); stroke: #34d399; stroke-width: 2; rx: 22; }
+      .human { fill: rgba(30,41,59,0.84); stroke: #94a3b8; stroke-width: 2; rx: 14; }
+      .policy { fill: rgba(8,51,68,0.72); stroke: #22d3ee; stroke-width: 2.2; rx: 14; }
+      .ai { fill: rgba(6,78,59,0.72); stroke: #34d399; stroke-width: 2.2; rx: 14; }
+      .verify { fill: rgba(136,19,55,0.68); stroke: #fb7185; stroke-width: 2.2; rx: 14; }
+      .prod { fill: rgba(120,53,15,0.55); stroke: #fbbf24; stroke-width: 2.2; rx: 14; }
+      .flow-left { stroke: #22d3ee; stroke-width: 4; fill: none; marker-end: url(#arrowCyan); }
+      .flow-right { stroke: #34d399; stroke-width: 4; fill: none; marker-end: url(#arrowEmerald); }
+      .divider { stroke: #334155; stroke-width: 2; stroke-dasharray: 10 8; }
+      .badge { fill: rgba(15,23,42,0.9); stroke: #475569; stroke-width: 1.5; rx: 999; }
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="900"/>
+  <rect width="1600" height="900" fill="url(#grid)" opacity="0.75"/>
+
+  <text x="70" y="80" class="title">Cilium Tetragon vs Shirudo</text>
+  <text x="70" y="118" class="subtitle">사람 중심 정책 운영에서 AI 에이전트 기반 자율 방어 루프로</text>
+
+  <rect x="70" y="165" width="690" height="650" class="panel-left"/>
+  <rect x="840" y="165" width="690" height="650" class="panel-right"/>
+  <line x1="800" y1="168" x2="800" y2="815" class="divider"/>
+
+  <text x="112" y="220" class="panel-title">Cilium Tetragon</text>
+  <text x="882" y="220" class="panel-title">Shirudo</text>
+
+  <rect x="120" y="270" width="250" height="105" class="human"/>
+  <text x="145" y="311" class="box-title">Security Engineer</text>
+  <text x="145" y="342" class="box-sub">위협 모델링</text>
+  <text x="145" y="367" class="tiny">정책 설계 중심</text>
+
+  <rect x="460" y="270" width="250" height="105" class="policy"/>
+  <text x="485" y="311" class="box-title">TracingPolicy</text>
+  <text x="485" y="342" class="box-sub">YAML 정책 작성</text>
+  <text x="485" y="367" class="tiny">사전 정의 규칙</text>
+
+  <rect x="120" y="465" width="250" height="105" class="policy"/>
+  <text x="145" y="506" class="box-title">Tetragon Engine</text>
+  <text x="145" y="537" class="box-sub">범용 eBPF 집행</text>
+  <text x="145" y="562" class="tiny">baseline security</text>
+
+  <rect x="460" y="465" width="250" height="105" class="prod"/>
+  <text x="485" y="506" class="box-title">Runtime Events</text>
+  <text x="485" y="537" class="box-sub">관측 · 경보 · 차단</text>
+  <text x="485" y="562" class="tiny">운영자 판단 필요</text>
+
+  <path d="M 370 322 L 460 322" class="flow-left"/>
+  <path d="M 585 375 C 585 430 245 415 245 465" class="flow-left"/>
+  <path d="M 370 517 L 460 517" class="flow-left"/>
+
+  <rect x="127" y="660" width="570" height="70" class="badge"/>
+  <text x="158" y="690" class="box-sub">핵심: 사람이 정책을 만들고 eBPF가 집행</text>
+  <text x="158" y="718" class="tiny">강점: 안정적 기준선 · 명시적 정책 · 운영자 통제</text>
+
+  <rect x="890" y="270" width="250" height="105" class="ai"/>
+  <text x="915" y="311" class="box-title">Local LLM</text>
+  <text x="915" y="342" class="box-sub">취약점 · 공격 흐름 분석</text>
+  <text x="915" y="367" class="tiny">외부 API 비의존</text>
+
+  <rect x="1230" y="270" width="250" height="105" class="ai"/>
+  <text x="1255" y="311" class="box-title">AI Agent</text>
+  <text x="1255" y="342" class="box-sub">방어 코드 생성</text>
+  <text x="1255" y="367" class="tiny">eBPF · micro patch</text>
+
+  <rect x="890" y="465" width="250" height="105" class="verify"/>
+  <text x="915" y="506" class="box-title">Sandbox + HSM</text>
+  <text x="915" y="537" class="box-sub">검증 · 서명</text>
+  <text x="915" y="562" class="tiny">무결성 / 출처 확인</text>
+
+  <rect x="1230" y="465" width="250" height="105" class="prod"/>
+  <text x="1255" y="506" class="box-title">Guardian Agent</text>
+  <text x="1255" y="537" class="box-sub">운영망 안전 적용</text>
+  <text x="1255" y="562" class="tiny">zero-day virtual patch</text>
+
+  <path d="M 1140 322 L 1230 322" class="flow-right"/>
+  <path d="M 1355 375 C 1355 430 1015 415 1015 465" class="flow-right"/>
+  <path d="M 1140 517 L 1230 517" class="flow-right"/>
+
+  <rect x="897" y="660" width="570" height="70" class="badge"/>
+  <text x="928" y="690" class="box-sub">핵심: AI가 방어안을 만들고 시스템이 검증 후 배포</text>
+  <text x="928" y="718" class="tiny">강점: 빠른 생성 · 샌드박스 검증 · 폐쇄망 자율 루프</text>
+
+  <rect x="252" y="777" width="1096" height="54" fill="rgba(15,23,42,0.88)" stroke="#334155" rx="14"/>
+  <text x="285" y="811" class="box-sub">정리: Tetragon은 기준선 보안에 강하고, Shirudo는 제로데이 가상 패치와 폐쇄망 긴급 대응 루프를 겨냥한다.</text>
+</svg>

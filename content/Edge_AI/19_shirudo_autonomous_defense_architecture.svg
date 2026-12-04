@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Shirudo AI autonomous defense architecture</title>
+  <desc id="desc">Closed on-premise autonomous defense loop using local LLM, AI agent, sandbox validation, signed registry, and guardian deployment.</desc>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.7"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowRose" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#fb7185"/>
+    </marker>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .bg { fill: #020617; }
+      .title { fill: #f8fafc; font: 700 42px 'Inter', 'Noto Sans KR', Arial, sans-serif; }
+      .subtitle { fill: #94a3b8; font: 500 21px 'Inter', 'Noto Sans KR', Arial, sans-serif; }
+      .zone-label { fill: #cbd5e1; font: 700 20px 'Inter', 'Noto Sans KR', Arial, sans-serif; }
+      .box-title { fill: #f8fafc; font: 700 22px 'Inter', 'Noto Sans KR', Arial, sans-serif; }
+      .box-sub { fill: #cbd5e1; font: 500 16px 'Inter', 'Noto Sans KR', Arial, sans-serif; }
+      .tiny { fill: #94a3b8; font: 500 14px 'Inter', 'Noto Sans KR', Arial, sans-serif; }
+      .zone { fill: rgba(15,23,42,0.55); stroke-width: 2; stroke-dasharray: 8 6; rx: 20; }
+      .ai { fill: rgba(8,51,68,0.72); stroke: #22d3ee; stroke-width: 2.2; rx: 14; }
+      .agent { fill: rgba(6,78,59,0.72); stroke: #34d399; stroke-width: 2.2; rx: 14; }
+      .security { fill: rgba(136,19,55,0.68); stroke: #fb7185; stroke-width: 2.2; rx: 14; }
+      .store { fill: rgba(76,29,149,0.72); stroke: #a78bfa; stroke-width: 2.2; rx: 14; }
+      .prod { fill: rgba(120,53,15,0.55); stroke: #fbbf24; stroke-width: 2.2; rx: 14; }
+      .flow { stroke: #38bdf8; stroke-width: 4; fill: none; marker-end: url(#arrow); }
+      .secure-flow { stroke: #fb7185; stroke-width: 4; fill: none; stroke-dasharray: 10 8; marker-end: url(#arrowRose); }
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="900"/>
+  <rect width="1600" height="900" fill="url(#grid)" opacity="0.75"/>
+
+  <text x="70" y="80" class="title">Shirudo: 폐쇄망 On-Premise AI 자율 방어 아키텍처</text>
+  <text x="70" y="118" class="subtitle">Local LLM → AI Agent → Sandbox Validation → Signed Registry → Guardian Deployment</text>
+
+  <rect x="58" y="155" width="360" height="610" class="zone" stroke="#22d3ee"/>
+  <rect x="450" y="155" width="390" height="610" class="zone" stroke="#34d399"/>
+  <rect x="872" y="155" width="270" height="610" class="zone" stroke="#a78bfa"/>
+  <rect x="1174" y="155" width="368" height="610" class="zone" stroke="#fbbf24"/>
+
+  <text x="82" y="193" class="zone-label">1. 내부 AI 추론 존</text>
+  <text x="474" y="193" class="zone-label">2. 오퍼레이터 / 샌드박스 검증 존</text>
+  <text x="898" y="193" class="zone-label">3. 사내 레지스트리</text>
+  <text x="1198" y="193" class="zone-label">4. 운영 프로덕션 존</text>
+
+  <rect x="100" y="255" width="276" height="126" class="ai" filter="url(#glow)"/>
+  <text x="125" y="297" class="box-title">GPU Server</text>
+  <text x="125" y="328" class="box-sub">vLLM / Ollama</text>
+  <text x="125" y="356" class="tiny">Qwen-Coder · Llama 계열</text>
+
+  <rect x="100" y="430" width="276" height="154" class="ai"/>
+  <text x="125" y="473" class="box-title">Local LLM</text>
+  <text x="125" y="504" class="box-sub">취약점 분석</text>
+  <text x="125" y="532" class="box-sub">공격 흐름 해석</text>
+  <text x="125" y="560" class="box-sub">방어 로직 초안 생성</text>
+
+  <rect x="495" y="245" width="300" height="118" class="agent"/>
+  <text x="520" y="288" class="box-title">AI Agent Orchestrator</text>
+  <text x="520" y="319" class="box-sub">방어 코드 생성</text>
+  <text x="520" y="346" class="tiny">eBPF Shield / Micro Patch</text>
+
+  <rect x="495" y="405" width="300" height="132" class="agent"/>
+  <text x="520" y="448" class="box-title">Digital Twin Sandbox</text>
+  <text x="520" y="479" class="box-sub">정상 트래픽 영향 검증</text>
+  <text x="520" y="507" class="box-sub">공격 차단 여부 검증</text>
+
+  <rect x="495" y="590" width="300" height="115" class="security"/>
+  <text x="520" y="633" class="box-title">Shirudo Operator + HSM</text>
+  <text x="520" y="664" class="box-sub">서명 · 무결성 · 출처 확인</text>
+  <text x="520" y="691" class="tiny">ML-DSA-87 적용 가능</text>
+
+  <rect x="905" y="335" width="204" height="180" class="store"/>
+  <text x="930" y="379" class="box-title">Artifact Registry</text>
+  <text x="930" y="410" class="box-sub">Harbor / Nexus</text>
+  <text x="930" y="450" class="box-sub">.bee Shield Package</text>
+  <text x="930" y="480" class="tiny">버전 관리 · 롤백 · 감사</text>
+
+  <rect x="1215" y="235" width="286" height="112" class="prod"/>
+  <text x="1240" y="278" class="box-title">Shirudo Guardian Agent</text>
+  <text x="1240" y="309" class="box-sub">서명 검증 후 적용</text>
+  <text x="1240" y="334" class="tiny">TPM 2.0 / .bpf keyring</text>
+
+  <rect x="1215" y="390" width="286" height="130" class="prod"/>
+  <text x="1240" y="433" class="box-title">Linux Kernel + eBPF</text>
+  <text x="1240" y="464" class="box-sub">eBPF Verifier</text>
+  <text x="1240" y="492" class="box-sub">eBPF Shield 적용</text>
+
+  <rect x="1215" y="560" width="286" height="120" class="prod"/>
+  <text x="1240" y="603" class="box-title">User Space Micro Patch</text>
+  <text x="1240" y="634" class="box-sub">서비스 무중단 가상 패치</text>
+  <text x="1240" y="661" class="tiny">Zero-day 대응 루프</text>
+
+  <path d="M 238 381 L 238 430" class="flow"/>
+  <path d="M 376 505 C 420 505 442 304 495 304" class="flow"/>
+  <path d="M 645 363 L 645 405" class="flow"/>
+  <path d="M 645 537 L 645 590" class="flow"/>
+  <path d="M 795 648 C 850 648 850 425 905 425" class="secure-flow"/>
+  <path d="M 1109 425 C 1160 425 1160 291 1215 291" class="secure-flow"/>
+  <path d="M 1358 347 L 1358 390" class="flow"/>
+  <path d="M 1358 520 L 1358 560" class="flow"/>
+
+  <rect x="166" y="804" width="1268" height="50" fill="rgba(15,23,42,0.75)" stroke="#334155" rx="12"/>
+  <text x="196" y="836" class="box-sub">핵심 루프: 내부 생성 → 샌드박스 검증 → HSM 서명 → 사내 레지스트리 저장 → Guardian Agent 배포 → 운영망 가상 패치</text>
+</svg>
