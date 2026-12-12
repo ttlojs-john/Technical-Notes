@@ -85,18 +85,13 @@
 
 </details>
 
-<<<<<<< HEAD
 <details>
 <summary><strong>📊 업무 자동화: 엑셀 데이터 분석기</strong> — 2개 문서 (<code>Excel_Analyzer/</code>)</summary>
 
-- [[Excel_Analyzer/project_completion_report|📊 프로젝트 완료 보고서: Excel Data Task Analyzer]] (`project_completion_report.md` · `2026-09-09`)
 - [[Excel_Analyzer/Project_Completion_Report_KR|📊 프로젝트 완료 보고서: Excel Data Task Analyzer]] (`Project_Completion_Report_KR.md` · `2026-09-09`)
+- [[Excel_Analyzer/project_completion_report|📊 프로젝트 완료 보고서: Excel Data Task Analyzer]] (`project_completion_report.md` · `2026-09-09`)
 
 </details>
-=======
-### 📄 보안 유틸리티: PDF 프로 보안 편집기
-> PyMuPDF 기반 개인정보 영구 파기 마스킹 및 한글 텍스트 박스 편집 데스크톱 앱
->>>>>>> fbac4cbd9206956fbaa7ed2102f4867c07c93a9a
 
 <details>
 <summary><strong>🔗 랭체인 & LLM 오케스트레이션 (LangChain Legacy)</strong> — 1개 문서 (<code>LangCain/</code>)</summary>
@@ -125,21 +120,8 @@
 
 </details>
 
-<<<<<<< HEAD
 <details>
 <summary><strong>🇩🇪 웹앱: 독일어 학습 플랫폼</strong> — 1개 문서 (<code>Self-study German/</code>)</summary>
-=======
-- **AI-Governance/** → 엔터프라이즈 AI 가드레일 및 안전한 실험 워크플로우
-- **AI_Security_&_MLOps/** → OS/컨테이너 취약점 자동 조치, 텔레그램 실시간 관제, Shirudo AI 자율 방어, Zero-Trust Egress 및 LLM 파인튜닝
-- **Account Management/** → AD 외부 계정 관리 도구 고도화 및 보안 강화
-- **Edge_AI/** → K3s 클러스터 기반 멀티모달 딥러닝 파이프라인 및 eBPF 방화벽 SOC 관제
-- **Excel_Analyzer/** → ITSM 티켓 데이터 집계, 작업자별 처리 시간 분석 및 반복 장애 추출 도구
-- **LangCain/** → Next.js + FastAPI 기반 멀티모달 AI 에이전트 및 고가용성 폴백 아키텍처
-- **PDF_APPS/** → PyMuPDF 기반 개인정보 영구 파기 마스킹 및 한글 텍스트 박스 편집 데스크톱 앱
-- **Personal Website/** → Quartz 디지털 가든 인프라, Grafana & Prometheus 모니터링 시스템 구축
-- **Self-study German/** → 글래스모피즘 UI, Web Speech TTS, 인터랙티브 퀴즈 기반 어학 학습 시스템
-- **openclaw/** → 일회용 브라우저 샌드박스, 인간 참여형(HIL) 제로트러스트 에이전트 및 멀티 에이전트 Quartz 파이프라인
->>>>>>> fbac4cbd9206956fbaa7ed2102f4867c07c93a9a
 
 - [[Self-study German/Project_Completion_Report_KR|🇩🇪 프로젝트 완료 보고서: 독일어 학습 웹 애플리케이션]] (`Project_Completion_Report_KR.md` · `2026-09-09`)
 
