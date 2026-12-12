@@ -102,12 +102,6 @@
 * [[LangCain/PROJECT_REPORT_EN|📘 LangChain AI Agent - Project Completion Report]] (`PROJECT_REPORT_EN.md` · `2026-09-09`)
   - *Next.js & FastAPI Enterprise AI Agent and Multimodal Fallback System Architecture*
 
-### 🔗 LangChain & LLM Orchestration
-> Next.js + FastAPI enterprise AI agent integration, multimodal fallback pipelines, and PM2 production operations.
-
-* [[LangChain/PROJECT_REPORT_EN|📘 LangChain AI Agent - Project Completion Report]] (`PROJECT_REPORT_EN.md` · `2026-09-09`)
-  - *Next.js & FastAPI Enterprise AI Agent and Multimodal Fallback System Architecture*
-
 ### 📄 Security: PDF Pro Redaction Editor
 > PyMuPDF desktop utility performing true structural PII byte-purging and localized text annotations.
 
@@ -154,7 +148,6 @@
 - **Edge_AI/** → On-premise K3s cluster running multimodal AI pipelines and eBPF cyber defense.
 - **Excel_Analyzer/** → Automated ticketing analysis, resolution metrics calculation, and repetitive issue clustering desktop tool.
 - **LangCain/** → Next.js + FastAPI enterprise AI agent integration, multimodal fallback pipelines, and PM2 production operations.
-- **LangChain/** → Next.js + FastAPI enterprise AI agent integration, multimodal fallback pipelines, and PM2 production operations.
 - **PDF_APPS/** → PyMuPDF desktop utility performing true structural PII byte-purging and localized text annotations.
 - **Personal Website/** → chaeyul.uk digital garden architecture, Grafana & Prometheus monitoring, and reverse-proxy hardening.
 - **Self-study German/** → Glassmorphism UI language learning application with Web Speech API integration and static hosting.

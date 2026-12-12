@@ -122,12 +122,6 @@
 * [[LangCain/PROJECT_REPORT_KR|📘 LangChain AI Agent - 프로젝트 완료 보고서]] (`PROJECT_REPORT_KR.md` · `2026-09-09`)
   - *Next.js & FastAPI 기반 엔터프라이즈 AI 에이전트 및 멀티모달 폴백 시스템 구축 보고서*
 
-### 🔗 랭체인 & LLM 오케스트레이션 (LangChain)
-> Next.js + FastAPI 기반 멀티모달 AI 에이전트 및 고가용성 폴백 아키텍처
-
-* [[LangChain/PROJECT_REPORT_KR|📘 LangChain AI Agent - 프로젝트 완료 보고서]] (`PROJECT_REPORT_KR.md` · `2026-09-09`)
-  - *Next.js & FastAPI 기반 엔터프라이즈 AI 에이전트 및 멀티모달 폴백 시스템 구축 보고서*
-
 ### 📄 보안 유틸리티: PDF 프로 보안 편집기
 > PyMuPDF 기반 개인정보 영구 파기 마스킹 및 한글 텍스트 박스 편집 데스크톱 앱
 
@@ -184,7 +178,6 @@
 - **Edge_AI/** → K3s 클러스터 기반 멀티모달 딥러닝 파이프라인 및 eBPF 방화벽 SOC 관제
 - **Excel_Analyzer/** → ITSM 티켓 데이터 집계, 작업자별 처리 시간 분석 및 반복 장애 추출 도구
 - **LangCain/** → Next.js + FastAPI 기반 멀티모달 AI 에이전트 및 고가용성 폴백 아키텍처
-- **LangChain/** → Next.js + FastAPI 기반 멀티모달 AI 에이전트 및 고가용성 폴백 아키텍처
 - **PDF_APPS/** → PyMuPDF 기반 개인정보 영구 파기 마스킹 및 한글 텍스트 박스 편집 데스크톱 앱
 - **Personal Website/** → Quartz 디지털 가든 인프라, Grafana & Prometheus 모니터링 시스템 구축
 - **Self-study German/** → 글래스모피즘 UI, Web Speech TTS, 인터랙티브 퀴즈 기반 어학 학습 시스템
