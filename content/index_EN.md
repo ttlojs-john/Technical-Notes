@@ -10,27 +10,31 @@
 ---
 
 ## 🆕 Recent Posts
-| Date | Folder | Document Title | Filename |
-| :--- | :--- | :--- | :--- |
-| `2026-12-12` | `Edge_AI` | [[Edge_AI/16_admin_console_mfa_google_otp_authentication_EN\|🔐 16. Admin Web Console Google Authenticator (MFA) Two-Factor Authentication Guide]] | `16_admin_console_mfa_google_otp_authentication_EN.md` |
-| `2026-12-12` | `AI_Security_&_MLOps` | [[AI_Security_&_MLOps/02_telegram_message_interaction_and_agent_control_EN\|📱 02. Telegram Message Interaction & Real-Time Agent Control Engine Development Guide]] | `02_telegram_message_interaction_and_agent_control_EN.md` |
-| `2026-12-12` | `AI_Security_&_MLOps` | [[AI_Security_&_MLOps/01_os_vulnerability_analysis_and_remediation_EN\|🛡️ 01. Comprehensive OS & Container Vulnerability Analysis & One-Click Automated Remediation Guide]] | `01_os_vulnerability_analysis_and_remediation_EN.md` |
-| `2026-09-09` | `openclaw` | [[openclaw/openclaw_Test\|🤖 OpenClaw: Autonomous AI Agent Architecture & Security Playbook]] | `openclaw_Test.md` |
-| `2026-09-09` | `Excel_Analyzer` | [[Excel_Analyzer/Project_Completion_Report_EN\|📊 Project Completion Report: Excel Data Task Analyzer]] | `Project_Completion_Report_EN.md` |
+
+- **[[Edge_AI/16_admin_console_mfa_google_otp_authentication_EN|🔐 16. Admin Web Console Google Authenticator (MFA) Two-Factor Authentication Guide]]**
+  - `2026-12-12` · `Edge_AI/` · `16_admin_console_mfa_google_otp_authentication_EN.md`
+- **[[AI_Security_&_MLOps/02_telegram_message_interaction_and_agent_control_EN|📱 02. Telegram Message Interaction & Real-Time Agent Control Engine Development Guide]]**
+  - `2026-12-12` · `AI_Security_&_MLOps/` · `02_telegram_message_interaction_and_agent_control_EN.md`
+- **[[AI_Security_&_MLOps/01_os_vulnerability_analysis_and_remediation_EN|🛡️ 01. Comprehensive OS & Container Vulnerability Analysis & One-Click Automated Remediation Guide]]**
+  - `2026-12-12` · `AI_Security_&_MLOps/` · `01_os_vulnerability_analysis_and_remediation_EN.md`
+- **[[openclaw/openclaw_Test|🤖 OpenClaw: Autonomous AI Agent Architecture & Security Playbook]]**
+  - `2026-09-09` · `openclaw/` · `openclaw_Test.md`
+- **[[Excel_Analyzer/Project_Completion_Report_EN|📊 Project Completion Report: Excel Data Task Analyzer]]**
+  - `2026-09-09` · `Excel_Analyzer/` · `Project_Completion_Report_EN.md`
 
 ---
 
 ## 📂 Workspace Directory Overview
 | Folder | Docs | Description |
 | :--- | :---: | :--- |
-| **🛡️ AI Security & MLOps Engineering** (`AI_Security_&_MLOps/`) | 2 | Automated OS/container remediation, Telegram agent control, Shirudo autonomous defense, Zero-Trust Egress, and LLM QLoRA fine-tuning. |
-| **🤖 Edge AI & In-Cluster Deep Learning** (`Edge_AI/`) | 16 | On-premise K3s cluster running multimodal AI pipelines and eBPF cyber defense. |
-| **📊 Automation: Excel Data Task Analyzer** (`Excel_Analyzer/`) | 1 | Automated ticketing analysis, resolution metrics calculation, and repetitive issue clustering desktop tool. |
-| **🔗 LangChain & LLM Orchestration (Legacy)** (`LangCain/`) | 1 | Next.js + FastAPI enterprise AI agent integration, multimodal fallback pipelines, and PM2 production operations. |
-| **📄 Security: PDF Pro Redaction Editor** (`PDF_APPS/`) | 1 | PyMuPDF desktop utility performing true structural PII byte-purging and localized text annotations. |
-| **🌐 DevOps, Infrastructure & Digital Garden** (`Personal Website/`) | 7 | chaeyul.uk digital garden architecture, Grafana & Prometheus monitoring, and reverse-proxy hardening. |
-| **🇩🇪 Web App: Self-Study German Platform** (`Self-study German/`) | 1 | Glassmorphism UI language learning application with Web Speech API integration and static hosting. |
-| **🧠 Autonomous AI Agents (OpenClaw & Hermes)** (`openclaw/`) | 1 | Zero-trust autonomous agent ecosystem with disposable browser sandbox, HIL governance, and Hermes multi-agent pipelines. |
+| **[[AI_Security_&_MLOps/index\|🛡️ AI Security & MLOps Engineering]]** (`AI_Security_&_MLOps/`) | 2 | Automated OS/container remediation, Telegram agent control, Shirudo autonomous defense, Zero-Trust Egress, and LLM QLoRA fine-tuning. |
+| **[[Edge_AI/index\|🤖 Edge AI & In-Cluster Deep Learning]]** (`Edge_AI/`) | 16 | On-premise K3s cluster running multimodal AI pipelines and eBPF cyber defense. |
+| **[[Excel_Analyzer/index\|📊 Automation: Excel Data Task Analyzer]]** (`Excel_Analyzer/`) | 1 | Automated ticketing analysis, resolution metrics calculation, and repetitive issue clustering desktop tool. |
+| **[[LangCain/index\|🔗 LangChain & LLM Orchestration (Legacy)]]** (`LangCain/`) | 1 | Next.js + FastAPI enterprise AI agent integration, multimodal fallback pipelines, and PM2 production operations. |
+| **[[PDF_APPS/index\|📄 Security: PDF Pro Redaction Editor]]** (`PDF_APPS/`) | 1 | PyMuPDF desktop utility performing true structural PII byte-purging and localized text annotations. |
+| **[[Personal Website/index\|🌐 DevOps, Infrastructure & Digital Garden]]** (`Personal Website/`) | 7 | chaeyul.uk digital garden architecture, Grafana & Prometheus monitoring, and reverse-proxy hardening. |
+| **[[Self-study German/index\|🇩🇪 Web App: Self-Study German Platform]]** (`Self-study German/`) | 1 | Glassmorphism UI language learning application with Web Speech API integration and static hosting. |
+| **[[openclaw/index\|🧠 Autonomous AI Agents (OpenClaw & Hermes)]]** (`openclaw/`) | 1 | Zero-trust autonomous agent ecosystem with disposable browser sandbox, HIL governance, and Hermes multi-agent pipelines. |
 
 ---
 

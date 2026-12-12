@@ -199,24 +199,15 @@ def build_recent_table(categories, lang="KR", limit=5):
     recent = docs[:limit]
 
     if lang == "KR":
-        lines = [
-            "## 🆕 최신 게시물 (Recent Updates)",
-            "| 게시일 | 폴더 | 문서 제목 | 파일명 |",
-            "| :--- | :--- | :--- | :--- |",
-        ]
+        lines = ["## 🆕 최신 게시물 (Recent Updates)", ""]
     else:
-        lines = [
-            "## 🆕 Recent Posts",
-            "| Date | Folder | Document Title | Filename |",
-            "| :--- | :--- | :--- | :--- |",
-        ]
+        lines = ["## 🆕 Recent Posts", ""]
 
     for doc in recent:
-        clean_title = doc["title"].replace("[최종 완료 보고서]", "").replace("|", "\\|").strip()
+        clean_title = doc["title"].replace("[최종 완료 보고서]", "").strip()
         link_path = f"{doc['folder']}/{doc['stem']}"
-        lines.append(
-            f"| `{doc['date']}` | `{doc['folder']}` | [[{link_path}\\|{clean_title}]] | `{doc['filename']}` |"
-        )
+        lines.append(f"- **[[{link_path}|{clean_title}]]**")
+        lines.append(f"  - `{doc['date']}` · `{doc['folder']}/` · `{doc['filename']}`")
     lines.append("")
     return lines
 
@@ -250,7 +241,7 @@ def build_korean_index(categories):
         if not kr_docs:
             continue
         title, desc = CATEGORY_META_KR.get(folder, (folder, "기술 구현 및 아키텍처 문서"))
-        lines.append(f"| **{title}** (`{folder}/`) | {len(kr_docs)} | {desc} |")
+        lines.append(f"| **[[{folder}/index\\|{title}]]** (`{folder}/`) | {len(kr_docs)} | {desc} |")
 
     lines.extend([
         "",
@@ -316,7 +307,7 @@ def build_english_index(categories):
         if not en_docs:
             continue
         title, desc = CATEGORY_META_EN.get(folder, (folder, "Technical Documentation"))
-        lines.append(f"| **{title}** (`{folder}/`) | {len(en_docs)} | {desc} |")
+        lines.append(f"| **[[{folder}/index\\|{title}]]** (`{folder}/`) | {len(en_docs)} | {desc} |")
 
     lines.extend([
         "",

@@ -68,7 +68,13 @@ article img {
   margin: 0.75rem 0;
 }
 
-// Crisp table styling for recent posts & technical matrices
+// Prevent long filenames or inline code from overflowing center column
+article code {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+// Crisp table styling for folder directory & technical matrices
 article table {
   border-collapse: collapse;
   width: 100%;

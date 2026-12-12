@@ -10,29 +10,33 @@
 ---
 
 ## 🆕 최신 게시물 (Recent Updates)
-| 게시일 | 폴더 | 문서 제목 | 파일명 |
-| :--- | :--- | :--- | :--- |
-| `2026-12-12` | `Edge_AI` | [[Edge_AI/16_admin_console_mfa_google_otp_authentication\|🔐 16. 관리자 웹 콘솔 Google OTP (MFA) 2단계 인증 구축 및 운영 가이드]] | `16_admin_console_mfa_google_otp_authentication.md` |
-| `2026-12-12` | `AI_Security_&_MLOps` | [[AI_Security_&_MLOps/02_telegram_message_interaction_and_agent_control\|📱 02. 텔레그램 메세지 인터랙션 및 실시간 작업 관제 엔진 개발 가이드 (Telegram Message Interaction & Realtime Agent Control)]] | `02_telegram_message_interaction_and_agent_control.md` |
-| `2026-12-12` | `AI_Security_&_MLOps` | [[AI_Security_&_MLOps/01_os_vulnerability_analysis_and_remediation\|🛡️ 01. OS 및 컨테이너 취약점 정밀 분석 및 원클릭 자동 조치 시스템 구축 가이드 (OS & Container Vulnerability Analysis & Automated Remediation)]] | `01_os_vulnerability_analysis_and_remediation.md` |
-| `2026-12-08` | `AI_Security_&_MLOps` | [[AI_Security_&_MLOps/05_qwen25_3b_windows_sre_qlora_finetuning\|🤖 05. Qwen2.5-3B로 만드는 Windows SRE 트러블슈팅 모델 (Windows SRE QLoRA Fine-Tuning)]] | `05_qwen25_3b_windows_sre_qlora_finetuning.md` |
-| `2026-12-08` | `AI_Security_&_MLOps` | [[AI_Security_&_MLOps/04_zero_trust_egress_security_architecture\|🌐 04. 제로 트러스트 Egress 통제: 내부 서버의 인터넷 출구를 좁히기 (Zero-Trust Egress Security Architecture)]] | `04_zero_trust_egress_security_architecture.md` |
+
+- **[[Edge_AI/16_admin_console_mfa_google_otp_authentication|🔐 16. 관리자 웹 콘솔 Google OTP (MFA) 2단계 인증 구축 및 운영 가이드]]**
+  - `2026-12-12` · `Edge_AI/` · `16_admin_console_mfa_google_otp_authentication.md`
+- **[[AI_Security_&_MLOps/02_telegram_message_interaction_and_agent_control|📱 02. 텔레그램 메세지 인터랙션 및 실시간 작업 관제 엔진 개발 가이드 (Telegram Message Interaction & Realtime Agent Control)]]**
+  - `2026-12-12` · `AI_Security_&_MLOps/` · `02_telegram_message_interaction_and_agent_control.md`
+- **[[AI_Security_&_MLOps/01_os_vulnerability_analysis_and_remediation|🛡️ 01. OS 및 컨테이너 취약점 정밀 분석 및 원클릭 자동 조치 시스템 구축 가이드 (OS & Container Vulnerability Analysis & Automated Remediation)]]**
+  - `2026-12-12` · `AI_Security_&_MLOps/` · `01_os_vulnerability_analysis_and_remediation.md`
+- **[[AI_Security_&_MLOps/05_qwen25_3b_windows_sre_qlora_finetuning|🤖 05. Qwen2.5-3B로 만드는 Windows SRE 트러블슈팅 모델 (Windows SRE QLoRA Fine-Tuning)]]**
+  - `2026-12-08` · `AI_Security_&_MLOps/` · `05_qwen25_3b_windows_sre_qlora_finetuning.md`
+- **[[AI_Security_&_MLOps/04_zero_trust_egress_security_architecture|🌐 04. 제로 트러스트 Egress 통제: 내부 서버의 인터넷 출구를 좁히기 (Zero-Trust Egress Security Architecture)]]**
+  - `2026-12-08` · `AI_Security_&_MLOps/` · `04_zero_trust_egress_security_architecture.md`
 
 ---
 
 ## 📂 프로젝트 폴더 안내 (Folder Directory)
 | 폴더 | 문서 수 | 설명 |
 | :--- | :---: | :--- |
-| **🧭 AI 거버넌스 & 샌드박스 (AI Governance)** (`AI-Governance/`) | 1 | 엔터프라이즈 AI 가드레일 및 안전한 실험 워크플로우 |
-| **🛡️ AI 보안 & MLOps 엔지니어링 (AI Security & MLOps)** (`AI_Security_&_MLOps/`) | 5 | OS/컨테이너 취약점 자동 조치, 텔레그램 실시간 관제, Shirudo AI 자율 방어, Zero-Trust Egress 및 LLM 파인튜닝 |
-| **🔐 계정 및 접근 관리 (Account Management)** (`Account Management/`) | 1 | AD 외부 계정 관리 도구 고도화 및 보안 강화 |
-| **🤖 엣지 AI & 인클러스터 딥러닝 (Edge AI)** (`Edge_AI/`) | 16 | K3s 클러스터 기반 멀티모달 딥러닝 파이프라인 및 eBPF 방화벽 SOC 관제 |
-| **📊 업무 자동화: 엑셀 데이터 분석기** (`Excel_Analyzer/`) | 2 | ITSM 티켓 데이터 집계, 작업자별 처리 시간 분석 및 반복 장애 추출 도구 |
-| **🔗 랭체인 & LLM 오케스트레이션 (LangChain Legacy)** (`LangCain/`) | 1 | Next.js + FastAPI 기반 멀티모달 AI 에이전트 및 고가용성 폴백 아키텍처 |
-| **📄 보안 유틸리티: PDF 프로 보안 편집기** (`PDF_APPS/`) | 1 | PyMuPDF 기반 개인정보 영구 파기 마스킹 및 한글 텍스트 박스 편집 데스크톱 앱 |
-| **🌐 데브옵스 & 디지털 가든 (chaeyul.uk)** (`Personal Website/`) | 7 | Quartz 디지털 가든 인프라, Grafana & Prometheus 모니터링 시스템 구축 |
-| **🇩🇪 웹앱: 독일어 학습 플랫폼** (`Self-study German/`) | 1 | 글래스모피즘 UI, Web Speech TTS, 인터랙티브 퀴즈 기반 어학 학습 시스템 |
-| **🧠 자율형 AI 에이전트 (OpenClaw & Hermes)** (`openclaw/`) | 6 | 일회용 브라우저 샌드박스, 인간 참여형(HIL) 제로트러스트 에이전트 및 멀티 에이전트 Quartz 파이프라인 |
+| **[[AI-Governance/index\|🧭 AI 거버넌스 & 샌드박스 (AI Governance)]]** (`AI-Governance/`) | 1 | 엔터프라이즈 AI 가드레일 및 안전한 실험 워크플로우 |
+| **[[AI_Security_&_MLOps/index\|🛡️ AI 보안 & MLOps 엔지니어링 (AI Security & MLOps)]]** (`AI_Security_&_MLOps/`) | 5 | OS/컨테이너 취약점 자동 조치, 텔레그램 실시간 관제, Shirudo AI 자율 방어, Zero-Trust Egress 및 LLM 파인튜닝 |
+| **[[Account Management/index\|🔐 계정 및 접근 관리 (Account Management)]]** (`Account Management/`) | 1 | AD 외부 계정 관리 도구 고도화 및 보안 강화 |
+| **[[Edge_AI/index\|🤖 엣지 AI & 인클러스터 딥러닝 (Edge AI)]]** (`Edge_AI/`) | 16 | K3s 클러스터 기반 멀티모달 딥러닝 파이프라인 및 eBPF 방화벽 SOC 관제 |
+| **[[Excel_Analyzer/index\|📊 업무 자동화: 엑셀 데이터 분석기]]** (`Excel_Analyzer/`) | 2 | ITSM 티켓 데이터 집계, 작업자별 처리 시간 분석 및 반복 장애 추출 도구 |
+| **[[LangCain/index\|🔗 랭체인 & LLM 오케스트레이션 (LangChain Legacy)]]** (`LangCain/`) | 1 | Next.js + FastAPI 기반 멀티모달 AI 에이전트 및 고가용성 폴백 아키텍처 |
+| **[[PDF_APPS/index\|📄 보안 유틸리티: PDF 프로 보안 편집기]]** (`PDF_APPS/`) | 1 | PyMuPDF 기반 개인정보 영구 파기 마스킹 및 한글 텍스트 박스 편집 데스크톱 앱 |
+| **[[Personal Website/index\|🌐 데브옵스 & 디지털 가든 (chaeyul.uk)]]** (`Personal Website/`) | 7 | Quartz 디지털 가든 인프라, Grafana & Prometheus 모니터링 시스템 구축 |
+| **[[Self-study German/index\|🇩🇪 웹앱: 독일어 학습 플랫폼]]** (`Self-study German/`) | 1 | 글래스모피즘 UI, Web Speech TTS, 인터랙티브 퀴즈 기반 어학 학습 시스템 |
+| **[[openclaw/index\|🧠 자율형 AI 에이전트 (OpenClaw & Hermes)]]** (`openclaw/`) | 6 | 일회용 브라우저 샌드박스, 인간 참여형(HIL) 제로트러스트 에이전트 및 멀티 에이전트 Quartz 파이프라인 |
 
 ---
 
@@ -88,8 +92,8 @@
 <details>
 <summary><strong>📊 업무 자동화: 엑셀 데이터 분석기</strong> — 2개 문서 (<code>Excel_Analyzer/</code>)</summary>
 
-- [[Excel_Analyzer/Project_Completion_Report_KR|📊 프로젝트 완료 보고서: Excel Data Task Analyzer]] (`Project_Completion_Report_KR.md` · `2026-09-09`)
 - [[Excel_Analyzer/project_completion_report|📊 프로젝트 완료 보고서: Excel Data Task Analyzer]] (`project_completion_report.md` · `2026-09-09`)
+- [[Excel_Analyzer/Project_Completion_Report_KR|📊 프로젝트 완료 보고서: Excel Data Task Analyzer]] (`Project_Completion_Report_KR.md` · `2026-09-09`)
 
 </details>
 
