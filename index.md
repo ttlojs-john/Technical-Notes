@@ -22,6 +22,7 @@
 ## 🆕 최신 게시물 (Recent Updates)
 | 게시일 | 폴더 | 문서 제목 | 파일명 | 요약 |
 | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-12` | `Edge_AI` | [[Edge_AI/16_admin_console_mfa_google_otp_authentication\|🔐 16. 관리자 웹 콘솔 Google OTP (MFA) 2단계 인증 구축 및 운영 가이드]] | `16_admin_console_mfa_google_otp_authentication.md` | 엔터프라이즈 제로 트러스트 보안을 위한 표준 RFC 6238 TOTP 기반 2단계 다중 인증(MFA) 아키텍처 및 관리자 운영 가이드 |
 | `2026-12-12` | `AI_Security_&_MLOps` | [[AI_Security_&_MLOps/02_telegram_message_interaction_and_agent_control\|📱 02. 텔레그램 메세지 인터랙션 및 실시간 작업 관제 엔진 개발 가이드 (Telegram Message Interaction & Realtime Agent Control)]] | `02_telegram_message_interaction_and_agent_control.md` | 대화형 인라인 키보드 모바일 원클릭 제어, 웹 대시보드 실시간 실행 터미널 스트리밍 및 상세 작업 보고서 직통 발송 체계 |
 | `2026-12-12` | `AI_Security_&_MLOps` | [[AI_Security_&_MLOps/01_os_vulnerability_analysis_and_remediation\|🛡️ 01. OS 및 컨테이너 취약점 정밀 분석 및 원클릭 자동 조치 시스템 구축 가이드 (OS & Container Vulnerability Analysis & Automated Remediation)]] | `01_os_vulnerability_analysis_and_remediation.md` | 호스트 OS 10대 보안 감사 100점(A+) 달성, 쿠버네티스 워크로드 CVE 단일화 및 원클릭 자동 조치 파이프라인 |
 | `2026-12-08` | `AI_Security_&_MLOps` | [[AI_Security_&_MLOps/05_qwen25_3b_windows_sre_qlora_finetuning\|🤖 05. Qwen2.5-3B로 만드는 Windows SRE 트러블슈팅 모델 (Windows SRE QLoRA Fine-Tuning)]] | `05_qwen25_3b_windows_sre_qlora_finetuning.md` | Microsoft Support 문서를 정제해 Windows 장애 대응용 Qwen2.5-3B 모델을 QLoRA로 학습하고 온디맨드 API로 연결하는 흐름과 ... |
@@ -29,7 +30,6 @@
 | `2026-12-04` | `AI_Security_&_MLOps` | [[AI_Security_&_MLOps/03_shirudo_ai_autonomous_defense_architecture\|🛡️ 03. 폐쇄망 On-Premise 환경을 위한 AI 자율 방어 아키텍처: Shirudo]] | `03_shirudo_ai_autonomous_defense_architecture.md` | 폐쇄망 On-Premise 환경에서 로컬 LLM과 AI 에이전트가 eBPF 기반 방어 코드를 생성·검증·서명·배포하는 Shirudo 자율 방어 아키텍처 정리 |
 | `2026-11-24` | `openclaw` | [[openclaw/hermes_multi_agent_quartz_pipeline\|🚀 Hostinger VPS 기반 Hermes 멀티 에이전트 및 블로그 자동 배포 구축기]] | `hermes_multi_agent_quartz_pipeline.md` | 단일 Hostinger VPS 환경에서 멀티플렉스 게이트웨이 기반 3종 AI 에이전트(@research, @Plan, @Chaeyul-AI) 연쇄 실행(Ch... |
 | `2026-11-24` | `openclaw` | [[openclaw/hermes-multiplex-vps-verified-draft-20261124\|🤖 02. Hermes 멀티플렉스 게이트웨이·Slack·Quartz 배포 테스트]] | `hermes-multiplex-vps-verified-draft-20261124.md` | Hostinger VPS에서 확인한 Hermes 3프로필 멀티플렉스 게이트웨이, SSH Deploy Key의 실제 푸시, Quartz GitHub Pages... |
-| `2026-11-24` | `openclaw` | [[openclaw/hermes-multi-agent-quartz-pipeline-kr\|🤖 Hostinger VPS 기반 Hermes 멀티 에이전트 오케스트레이션 및 Quartz 블로그 자동 배포 구축기]] | `hermes-multi-agent-quartz-pipeline-kr.md` | 단일 Hostinger VPS 환경에서 멀티플렉스 게이트웨이 기반 3종 AI 에이전트(@research, @Plan, @Chaeyul-AI) 연쇄 실행(Ch... |
 
 ---
 
@@ -105,15 +105,15 @@
   - *Edge AI 엔터프라이즈 인프라 보안 진단, 6대 방화벽 고도화 및 텔레그램 SOC 관제 구축 완료 보고서*
 * [[Edge_AI/15_ebpf_cilium_hubble_ai_firewall_and_telegram_soc_report|🛡️ 15. eBPF 실리움(Cilium) & 허블(Hubble) + 로컬 AI 지능형 침입 차단 및 텔레그램 관제 종합 구축 최종 완료 보고서]] (`15_ebpf_cilium_hubble_ai_firewall_and_telegram_soc_report.md` · `2026-09-09`)
   - *Edge AI 엔터프라이즈 인프라 보안 진단, 6대 방화벽 고도화 및 텔레그램 SOC 관제 구축 결과 종합 보고서*
-* [[Edge_AI/16_admin_console_mfa_google_otp_authentication|🔐 16. 관리자 웹 콘솔 Google OTP (MFA) 2단계 인증 구축 및 운영 가이드]] (`16_admin_console_mfa_google_otp_authentication.md` · `2026-09-09`)
+* [[Edge_AI/16_admin_console_mfa_google_otp_authentication|🔐 16. 관리자 웹 콘솔 Google OTP (MFA) 2단계 인증 구축 및 운영 가이드]] (`16_admin_console_mfa_google_otp_authentication.md` · `2026-12-12`)
   - *엔터프라이즈 제로 트러스트 보안을 위한 표준 RFC 6238 TOTP 기반 2단계 다중 인증(MFA) 아키텍처 및 관리자 운영 가이드*
 
 ### 📊 업무 자동화: 엑셀 데이터 분석기
 > ITSM 티켓 데이터 집계, 작업자별 처리 시간 분석 및 반복 장애 추출 도구
 
-* [[Excel_Analyzer/project_completion_report|📊 프로젝트 완료 보고서: Excel Data Task Analyzer]] (`project_completion_report.md` · `2026-09-09`)
-  - *IT 지원 및 티켓 데이터 분석/집계 자동화 데스크톱 솔루션 구축 보고서*
 * [[Excel_Analyzer/Project_Completion_Report_KR|📊 프로젝트 완료 보고서: Excel Data Task Analyzer]] (`Project_Completion_Report_KR.md` · `2026-09-09`)
+  - *IT 지원 및 티켓 데이터 분석/집계 자동화 데스크톱 솔루션 구축 보고서*
+* [[Excel_Analyzer/project_completion_report|📊 프로젝트 완료 보고서: Excel Data Task Analyzer]] (`project_completion_report.md` · `2026-09-09`)
   - *IT 지원 및 티켓 데이터 분석/집계 자동화 데스크톱 솔루션 구축 보고서*
 
 ### 🔗 랭체인 & LLM 오케스트레이션 (LangChain Legacy)
