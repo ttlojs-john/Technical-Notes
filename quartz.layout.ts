@@ -33,13 +33,16 @@ export const defaultContentPageLayout: PageLayout = {
     Component.Explorer({
       title: "📂 폴더 및 문서 탐색",
       folderDefaultState: "collapsed",
+      folderClickBehavior: "collapse",
       useSavedState: true,
     }),
-    Component.RecentNotes({
-      title: "🆕 최신 게시물 (Recent Updates)",
-      limit: 7,
-      showTags: true,
-    }),
+    Component.DesktopOnly(
+      Component.RecentNotes({
+        title: "🆕 최신 게시물 (Recent Updates)",
+        limit: 7,
+        showTags: true,
+      }),
+    ),
   ],
   right: [
     Component.Graph(),
@@ -63,7 +66,12 @@ export const defaultListPageLayout: PageLayout = {
         { Component: Component.Darkmode() },
       ],
     }),
-    Component.Explorer(),
+    Component.Explorer({
+      title: "📂 폴더 및 문서 탐색",
+      folderDefaultState: "collapsed",
+      folderClickBehavior: "collapse",
+      useSavedState: true,
+    }),
   ],
   right: [],
 }
