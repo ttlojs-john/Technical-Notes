@@ -1,5 +1,5 @@
 ---
-title: "20. 제로 트러스트 Egress 통제: 내부 서버의 인터넷 출구를 좁히기"
+title: "04. 제로 트러스트 Egress 통제: 내부 서버의 인터넷 출구를 좁히기"
 date: 2026-12-08
 tags:
   - 네트워크보안
@@ -11,9 +11,21 @@ tags:
 description: "직접 아웃바운드와 공용 DNS를 기본 차단하고, 필요한 DNS·SMTP·API 통신을 DMZ 중계 지점에서 통제하는 실무형 네트워크 보안 패턴"
 ---
 
-# 20. 제로 트러스트 Egress 통제: 내부 서버의 인터넷 출구를 좁히기
+# 🌐 04. 제로 트러스트 Egress 통제: 내부 서버의 인터넷 출구를 좁히기 (Zero-Trust Egress Security Architecture)
 
-> 보안에 절대적인 정답은 없습니다. 다만 내부에서 외부로 나가는 경로를 기본 차단하고 필요한 통신만 중계하는 것은 유출과 C2 위험을 줄이는 현실적인 방어선입니다.
+> **직접 아웃바운드와 공용 DNS를 기본 차단하고, 필요한 DNS·SMTP·API 통신을 DMZ 중계 지점에서 통제하는 실무형 네트워크 보안 패턴**
+
+> [!TIP]
+> 🌐 **Language / 언어 선택**: **🇰🇷 한국어 전용 문서 (Korean)**
+
+---
+
+## 🔗 문서 이동 (Navigation)
+- [01. OS 및 컨테이너 취약점 분석 및 원클릭 자동 조치](./01_os_vulnerability_analysis_and_remediation.md)
+- [02. 텔레그램 메세지 인터랙션 및 실시간 작업 관제](./02_telegram_message_interaction_and_agent_control.md)
+- [03. 폐쇄망 On-Premise 환경을 위한 AI 자율 방어 아키텍처: Shirudo](./03_shirudo_ai_autonomous_defense_architecture.md)
+- **[04. 제로 트러스트 Egress 통제: 내부 서버의 인터넷 출구를 좁히기](./04_zero_trust_egress_security_architecture.md)**
+- [05. Qwen2.5-3B로 만드는 Windows SRE 트러블슈팅 모델](./05_qwen25_3b_windows_sre_qlora_finetuning.md)
 
 ---
 
@@ -21,7 +33,7 @@ description: "직접 아웃바운드와 공용 DNS를 기본 차단하고, 필�
 
 서버가 인터넷에 직접 연결되는 구조에서는 침해된 워크로드가 공격자 서버와 통신하거나 데이터를 반출할 출구가 생깁니다. 이 설계는 **기본 거부(Default Deny)**를 바탕으로 직접 아웃바운드를 차단하고, 필요한 통신만 DMZ 보안 게이트웨이를 통해 허용합니다.
 
-![제로 트러스트 Egress 보안 아키텍처](./20_zero_trust_egress_architecture.png)
+![제로 트러스트 Egress 보안 아키텍처](./04_zero_trust_egress_architecture.png)
 *▲ 프로덕션 워크로드의 직접 인터넷·공용 DNS 접속은 차단하고, DNS와 승인된 SMTP/API 통신은 DMZ에서 중재하는 구조*
 
 ## 설계 포인트

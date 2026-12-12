@@ -30,8 +30,16 @@ export const defaultContentPageLayout: PageLayout = {
     Component.MobileOnly(Component.Spacer()),
     Component.Search(),
     Component.Darkmode(),
-    Component.Explorer(), // 햄버거 메뉴(≡)를 위해 이건 그대로 둡니다.
-    Component.DesktopOnly(Component.RecentNotes({ title: "Recent updates", limit: 3 })), // 🚀 핵심: 여기에 DesktopOnly를 씌워줍니다!
+    Component.Explorer({
+      title: "📂 폴더 및 문서 탐색",
+      folderDefaultState: "collapsed",
+      useSavedState: true,
+    }),
+    Component.RecentNotes({
+      title: "🆕 최신 게시물 (Recent Updates)",
+      limit: 7,
+      showTags: true,
+    }),
   ],
   right: [
     Component.Graph(),

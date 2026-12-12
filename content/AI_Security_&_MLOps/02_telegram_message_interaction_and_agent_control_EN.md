@@ -1,30 +1,17 @@
-# 📱 18. Telegram Message Interaction & Real-Time Agent Control Engine Development Guide
+# 📱 02. Telegram Message Interaction & Real-Time Agent Control Engine Development Guide
 > **Interactive Inline Keyboard Mobile One-Click Control, Web Dashboard Real-Time Execution Terminal Streaming, and Direct Delivery Engine for Detailed Task Completion Reports**
 
 > [!TIP]
-> 🌐 **Language Selector**: **[🇰🇷 한국어 버전으로 전환 (Switch to Korean)](./18_텔레그램_메세지_인터랙션_개발.md)** | **[🇺🇸 English (Current Document)](./18_telegram_message_interaction_and_agent_control_EN.md)**
+> 🌐 **Language Selector**: **[🇰🇷 한국어 버전으로 전환 (Switch to Korean)](./02_telegram_message_interaction_and_agent_control.md)** | **[🇺🇸 English (Current Document)](./02_telegram_message_interaction_and_agent_control_EN.md)**
 
 ---
 
 ## 🔗 Navigation
-- [01. System Overview](./01_system_overview_EN.md)
-- [02. System Architecture Blueprint](./02_system_architecture_EN.md)
-- [03. Installation History](./03_installation_history_EN.md)
-- [04. Upgrades & Evolution](./04_upgrades_and_evolution_EN.md)
-- [05. Detailed Workflows](./05_detailed_workflows_EN.md)
-- [06. Security & Tuning](./06_security_and_tuning_EN.md)
-- [07. Operations & Deployment](./07_operations_and_deployment_EN.md)
-- [08. K9s AI Engine Monitoring](./08_k9s_ai_engine_and_workload_monitoring_EN.md)
-- [09. MLOps Multi-Engine Benchmark](./09_mlops_multi_engine_architecture_and_benchmark_EN.md)
-- [10. Smart Text Chunking & Splitter](./10_smart_text_chunking_and_message_splitter_EN.md)
-- [11. External AI (Gemini) Integration](./11_external_ai_gemini_integration_and_admin_console_EN.md)
-- [12. Host OS Firewall & IPS](./12_host_os_firewall_and_intrusion_prevention_guide_EN.md)
-- [13. Hardware Scale-Up (32C/192GB/GPU)](./13_hardware_scaleup_32core_192gb_gpu_optimization_EN.md)
-- [14. eBPF Cilium & AI Firewall + Telegram SOC](./14_ebpf_cilium_ai_firewall_and_telegram_soc_EN.md)
-- [15. eBPF Cilium Final Completion Report](./15_ebpf_cilium_hubble_ai_firewall_and_telegram_soc_report_EN.md)
-- [16. Admin Web Console Google OTP (MFA) Authentication](./16_admin_console_mfa_google_otp_authentication_EN.md)
-- [17. OS & Container Vulnerability Analysis & Remediation](./17_os_vulnerability_analysis_and_remediation_EN.md)
-- **[18. Telegram Message Interaction & Real-time Agent Control](./18_telegram_message_interaction_and_agent_control_EN.md)**
+- [01. OS & Container Vulnerability Analysis & Remediation](./01_os_vulnerability_analysis_and_remediation_EN.md)
+- **[02. Telegram Message Interaction & Real-time Agent Control](./02_telegram_message_interaction_and_agent_control_EN.md)**
+- [03. Shirudo: AI Autonomous Defense Architecture for Air-Gapped On-Premise (KR)](./03_shirudo_ai_autonomous_defense_architecture.md)
+- [04. Zero-Trust Egress Control Architecture (KR)](./04_zero_trust_egress_security_architecture.md)
+- [05. Windows SRE Troubleshooting Model with Qwen2.5-3B QLoRA (KR)](./05_qwen25_3b_windows_sre_qlora_finetuning.md)
 
 ---
 

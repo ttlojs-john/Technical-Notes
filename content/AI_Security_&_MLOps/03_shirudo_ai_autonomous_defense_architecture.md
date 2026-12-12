@@ -1,5 +1,5 @@
 ---
-title: "19. 폐쇄망 On-Premise 환경을 위한 AI 자율 방어 아키텍처: Shirudo"
+title: "03. 폐쇄망 On-Premise 환경을 위한 AI 자율 방어 아키텍처: Shirudo"
 date: 2026-12-04
 tags:
   - Shirudo
@@ -18,23 +18,21 @@ tags:
 description: "폐쇄망 On-Premise 환경에서 로컬 LLM과 AI 에이전트가 eBPF 기반 방어 코드를 생성·검증·서명·배포하는 Shirudo 자율 방어 아키텍처 정리"
 ---
 
-# 19. 폐쇄망 On-Premise 환경을 위한 AI 자율 방어 아키텍처: Shirudo
+# 🛡️ 03. 폐쇄망 On-Premise 환경을 위한 AI 자율 방어 아키텍처: Shirudo
 
-> 로컬 LLM과 AI 에이전트가 취약점 분석부터 eBPF 방어 코드 생성, 샌드박스 검증, 서명, 사내 배포까지 수행하는 자율 방어 구조
+> **로컬 LLM과 AI 에이전트가 취약점 분석부터 eBPF 방어 코드 생성, 샌드박스 검증, 서명, 사내 배포까지 수행하는 자율 방어 구조**
 
 > [!TIP]
-> 🌐 **Language / 언어 선택**: **🇰🇷 한국어 전용 문서**
+> 🌐 **Language / 언어 선택**: **🇰🇷 한국어 전용 문서 (Korean)**
 
 ---
 
-## 문서 이동
-
-- [14. eBPF 실리움 & 로컬 AI 방화벽 + 텔레그램 관제](./14_ebpf_cilium_ai_firewall_and_telegram_soc.md)
-- [15. eBPF 실리움 종합 구축 최종 완료 보고서](./15_ebpf_cilium_hubble_ai_firewall_and_telegram_soc_report.md)
-- [16. 관리자 웹 콘솔 Google OTP 2단계 인증](./16_admin_console_mfa_google_otp_authentication.md)
-- [17. OS 및 컨테이너 취약점 분석 및 원클릭 자동 조치](./17_OS_취약점_분석_및_조치.md)
-- [18. 텔레그램 메시지 인터랙션 및 실시간 작업 관제](./18_텔레그램_메세지_인터랙션_개발.md)
-- **[19. Shirudo AI 자율 방어 아키텍처](./19_shirudo_ai_autonomous_defense_architecture.md)**
+## 🔗 문서 이동 (Navigation)
+- [01. OS 및 컨테이너 취약점 분석 및 원클릭 자동 조치](./01_os_vulnerability_analysis_and_remediation.md)
+- [02. 텔레그램 메세지 인터랙션 및 실시간 작업 관제](./02_telegram_message_interaction_and_agent_control.md)
+- **[03. 폐쇄망 On-Premise 환경을 위한 AI 자율 방어 아키텍처: Shirudo](./03_shirudo_ai_autonomous_defense_architecture.md)**
+- [04. 제로 트러스트 Egress 통제: 내부 서버의 인터넷 출구를 좁히기](./04_zero_trust_egress_security_architecture.md)
+- [05. Qwen2.5-3B로 만드는 Windows SRE 트러블슈팅 모델](./05_qwen25_3b_windows_sre_qlora_finetuning.md)
 
 ---
 
@@ -69,7 +67,7 @@ Shirudo가 겨냥하는 지점은 여기입니다.
 
 ## 전체 구조
 
-![Shirudo AI 자율 방어 아키텍처](./19_shirudo_autonomous_defense_architecture.svg)
+![Shirudo AI 자율 방어 아키텍처](./03_shirudo_autonomous_defense_architecture.svg)
 *▲ 로컬 LLM, AI 에이전트, 샌드박스 검증, HSM 서명, 사내 레지스트리, Guardian Agent로 이어지는 폐쇄망 자율 방어 루프*
 
 Shirudo는 네 개의 구역으로 나눠 볼 수 있습니다.
@@ -153,7 +151,7 @@ Guardian Agent는 다음 요소들과 연동합니다.
 
 ## Cilium Tetragon과 Shirudo의 차이
 
-![Cilium Tetragon과 Shirudo 비교](./19_shirudo_vs_tetragon.svg)
+![Cilium Tetragon과 Shirudo 비교](./03_shirudo_vs_tetragon.svg)
 *▲ Tetragon은 사람이 정책을 작성하고 eBPF가 집행하는 구조에 가깝고, Shirudo는 AI가 방어안을 만들고 시스템이 검증한 뒤 운영망에 적용하는 구조를 지향한다.*
 
 Cilium Tetragon은 안정적이고 검증된 eBPF 보안 도구입니다. 보안 엔지니어가 YAML 기반 TracingPolicy를 작성하고, 이를 범용 eBPF 엔진에 적용합니다. 정책 설계와 운영의 중심은 사람입니다.

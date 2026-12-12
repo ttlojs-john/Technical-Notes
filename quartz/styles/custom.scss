@@ -1,3 +1,46 @@
 @use "./base.scss";
 
-// put your custom CSS here!
+// Pretendard Korean & English webfont for clean readability
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
+
+:root {
+  --bodyFont: "Pretendard", "Source Sans Pro", -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+  --headerFont: "Pretendard", "Schibsted Grotesk", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--bodyFont);
+  line-height: 1.72;
+  letter-spacing: -0.01em;
+  word-break: keep-all;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--headerFont);
+  letter-spacing: -0.02em;
+}
+
+// Clean image presentation for architecture diagrams and screenshots
+article img {
+  border-radius: 8px;
+  border: 1px solid var(--lightgray);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  margin: 0.75rem 0;
+}
+
+// Crisp table styling for recent posts & technical matrices
+article table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.93rem;
+}
+
+article th {
+  background-color: var(--highlight);
+  font-weight: 600;
+}
+
+article td, article th {
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--lightgray);
+}

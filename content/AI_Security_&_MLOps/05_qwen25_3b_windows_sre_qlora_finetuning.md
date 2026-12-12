@@ -1,5 +1,5 @@
 ---
-title: "21. Qwen2.5-3B로 만드는 Windows SRE 트러블슈팅 모델"
+title: "05. Qwen2.5-3B로 만드는 Windows SRE 트러블슈팅 모델"
 date: 2026-12-08
 tags:
   - Qwen2.5
@@ -13,9 +13,21 @@ tags:
 description: "Microsoft Support 문서를 정제해 Windows 장애 대응용 Qwen2.5-3B 모델을 QLoRA로 학습하고 온디맨드 API로 연결하는 흐름과 실전 주의사항"
 ---
 
-# 21. Qwen2.5-3B로 만드는 Windows SRE 트러블슈팅 모델
+# 🤖 05. Qwen2.5-3B로 만드는 Windows SRE 트러블슈팅 모델 (Windows SRE QLoRA Fine-Tuning)
 
-> Microsoft Support 문서를 정제해 Qwen2.5-3B를 QLoRA로 학습하고, 장애 원인·진단 명령·해결 절차를 답하는 온디맨드 모델로 연결한 기록입니다.
+> **Microsoft Support 문서를 정제해 Qwen2.5-3B를 QLoRA로 학습하고, 장애 원인·진단 명령·해결 절차를 답하는 온디맨드 모델로 연결한 실전 가이드**
+
+> [!TIP]
+> 🌐 **Language / 언어 선택**: **🇰🇷 한국어 전용 문서 (Korean)**
+
+---
+
+## 🔗 문서 이동 (Navigation)
+- [01. OS 및 컨테이너 취약점 분석 및 원클릭 자동 조치](./01_os_vulnerability_analysis_and_remediation.md)
+- [02. 텔레그램 메세지 인터랙션 및 실시간 작업 관제](./02_telegram_message_interaction_and_agent_control.md)
+- [03. 폐쇄망 On-Premise 환경을 위한 AI 자율 방어 아키텍처: Shirudo](./03_shirudo_ai_autonomous_defense_architecture.md)
+- [04. 제로 트러스트 Egress 통제: 내부 서버의 인터넷 출구를 좁히기](./04_zero_trust_egress_security_architecture.md)
+- **[05. Qwen2.5-3B로 만드는 Windows SRE 트러블슈팅 모델](./05_qwen25_3b_windows_sre_qlora_finetuning.md)**
 
 ---
 
@@ -30,7 +42,7 @@ description: "Microsoft Support 문서를 정제해 Windows 장애 대응용 Qwe
 
 베이스 모델은 `Qwen/Qwen2.5-3B-Instruct`, 학습 방식은 4-bit NF4 QLoRA입니다. LoRA 설정은 `r=16`, `lora_alpha=32`이며, 학습된 어댑터는 Hugging Face Hub에 올린 뒤 FastAPI와 Cloudflare Tunnel을 통해 온디맨드 API로 제공하는 구성입니다.
 
-![Windows SRE Qwen2.5-3B 파인튜닝 및 배포 흐름](./21_qwen_windows_sre_finetuning.png)
+![Windows SRE Qwen2.5-3B 파인튜닝 및 배포 흐름](./05_qwen_windows_sre_finetuning.png)
 *▲ 로컬에서 Microsoft 문서를 정제하고 Kaggle T4에서 QLoRA 학습을 진행한 뒤, Hugging Face 어댑터를 추론 API에 연결하는 흐름. 그림의 1,867개 샘플과 학습 상태는 해당 실행 기록의 값이며, 모델 품질을 입증하는 독립 평가 결과는 아닙니다.*
 
 ## 전체 흐름
