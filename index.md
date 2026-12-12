@@ -92,8 +92,8 @@
 <details>
 <summary><strong>📊 업무 자동화: 엑셀 데이터 분석기</strong> — 2개 문서 (<code>Excel_Analyzer/</code>)</summary>
 
-- [[Excel_Analyzer/project_completion_report|📊 프로젝트 완료 보고서: Excel Data Task Analyzer]] (`project_completion_report.md` · `2026-09-09`)
 - [[Excel_Analyzer/Project_Completion_Report_KR|📊 프로젝트 완료 보고서: Excel Data Task Analyzer]] (`Project_Completion_Report_KR.md` · `2026-09-09`)
+- [[Excel_Analyzer/project_completion_report|📊 프로젝트 완료 보고서: Excel Data Task Analyzer]] (`project_completion_report.md` · `2026-09-09`)
 
 </details>
 
