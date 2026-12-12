@@ -71,12 +71,17 @@
 
 - [[Excel_Analyzer/Project_Completion_Report_EN|📊 Project Completion Report: Excel Data Task Analyzer]] (`Project_Completion_Report_EN.md` · `2026-09-09`)
 
+<<<<<<< HEAD
 </details>
 
 <details>
 <summary><strong>🔗 LangChain & LLM Orchestration (Legacy)</strong> — 1 docs (<code>LangCain/</code>)</summary>
 
 - [[LangCain/PROJECT_REPORT_EN|📘 LangChain AI Agent - Project Completion Report]] (`PROJECT_REPORT_EN.md` · `2026-09-09`)
+=======
+### 📄 Security: PDF Pro Redaction Editor
+> PyMuPDF desktop utility performing true structural PII byte-purging and localized text annotations.
+>>>>>>> fbac4cbd9206956fbaa7ed2102f4867c07c93a9a
 
 </details>
 
@@ -105,7 +110,20 @@
 
 - [[Self-study German/Project_Completion_Report_EN|🇩🇪 Project Completion Report: German Learning Web Application]] (`Project_Completion_Report_EN.md` · `2026-09-09`)
 
+<<<<<<< HEAD
 </details>
+=======
+- **AI-Governance/** → Practical AI guardrails and safe experimentation workflows.
+- **AI_Security_&_MLOps/** → Automated OS/container remediation, Telegram agent control, Shirudo autonomous defense, Zero-Trust Egress, and LLM QLoRA fine-tuning.
+- **Account Management/** → AD external account management tool enhancement and security hardening.
+- **Edge_AI/** → On-premise K3s cluster running multimodal AI pipelines and eBPF cyber defense.
+- **Excel_Analyzer/** → Automated ticketing analysis, resolution metrics calculation, and repetitive issue clustering desktop tool.
+- **LangCain/** → Next.js + FastAPI enterprise AI agent integration, multimodal fallback pipelines, and PM2 production operations.
+- **PDF_APPS/** → PyMuPDF desktop utility performing true structural PII byte-purging and localized text annotations.
+- **Personal Website/** → chaeyul.uk digital garden architecture, Grafana & Prometheus monitoring, and reverse-proxy hardening.
+- **Self-study German/** → Glassmorphism UI language learning application with Web Speech API integration and static hosting.
+- **openclaw/** → Zero-trust autonomous agent ecosystem with disposable browser sandbox, HIL governance, and Hermes multi-agent pipelines.
+>>>>>>> fbac4cbd9206956fbaa7ed2102f4867c07c93a9a
 
 <details>
 <summary><strong>🧠 Autonomous AI Agents (OpenClaw & Hermes)</strong> — 1 docs (<code>openclaw/</code>)</summary>
