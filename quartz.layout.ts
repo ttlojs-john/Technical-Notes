@@ -38,9 +38,9 @@ export const defaultContentPageLayout: PageLayout = {
     }),
     Component.DesktopOnly(
       Component.RecentNotes({
-        title: "🆕 최신 게시물 (Recent Updates)",
-        limit: 7,
-        showTags: true,
+        title: "🆕 최신 게시물",
+        limit: 4,
+        showTags: false,
       }),
     ),
   ],

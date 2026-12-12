@@ -20,6 +20,47 @@ h1, h2, h3, h4, h5, h6 {
   letter-spacing: -0.02em;
 }
 
+// Ensure left sidebar Explorer expands properly without being squeezed by RecentNotes
+.sidebar.left {
+  .explorer:not(.collapsed) {
+    flex: 1 1 auto;
+    min-height: 14rem;
+  }
+
+  .recent-notes {
+    flex: 0 0 auto;
+    max-height: 34vh;
+    overflow-y: auto;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--lightgray);
+
+    & > h3 {
+      font-size: 0.92rem;
+      margin: 0 0 0.4rem 0;
+    }
+
+    & > ul.recent-ul {
+      margin-top: 0.25rem;
+
+      & > li {
+        margin: 0.45rem 0;
+
+        .section > .desc > h3 {
+          font-size: 0.82rem;
+          font-weight: 500;
+          line-height: 1.35;
+          margin: 0;
+        }
+
+        .section > .meta {
+          font-size: 0.72rem;
+          margin: 0.1rem 0 0 0;
+        }
+      }
+    }
+  }
+}
+
 // Clean image presentation for architecture diagrams and screenshots
 article img {
   border-radius: 8px;
@@ -32,7 +73,7 @@ article img {
 article table {
   border-collapse: collapse;
   width: 100%;
-  font-size: 0.93rem;
+  font-size: 0.92rem;
 }
 
 article th {
@@ -41,6 +82,6 @@ article th {
 }
 
 article td, article th {
-  padding: 0.55rem 0.75rem;
+  padding: 0.5rem 0.7rem;
   border: 1px solid var(--lightgray);
 }

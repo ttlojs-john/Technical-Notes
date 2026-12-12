@@ -191,7 +191,7 @@ CATEGORY_META_EN = {
 }
 
 
-def build_recent_table(categories, lang="KR", limit=8):
+def build_recent_table(categories, lang="KR", limit=5):
     docs = []
     for folder, data in categories.items():
         docs.extend(data[lang])
@@ -201,24 +201,21 @@ def build_recent_table(categories, lang="KR", limit=8):
     if lang == "KR":
         lines = [
             "## 🆕 최신 게시물 (Recent Updates)",
-            "| 게시일 | 폴더 | 문서 제목 | 파일명 | 요약 |",
-            "| :--- | :--- | :--- | :--- | :--- |",
+            "| 게시일 | 폴더 | 문서 제목 | 파일명 |",
+            "| :--- | :--- | :--- | :--- |",
         ]
     else:
         lines = [
             "## 🆕 Recent Posts",
-            "| Date | Folder | Document Title | Filename | Summary |",
-            "| :--- | :--- | :--- | :--- | :--- |",
+            "| Date | Folder | Document Title | Filename |",
+            "| :--- | :--- | :--- | :--- |",
         ]
 
     for doc in recent:
         clean_title = doc["title"].replace("[최종 완료 보고서]", "").replace("|", "\\|").strip()
-        summary = (doc["desc"] or "-").replace("|", "\\|")
-        if len(summary) > 90:
-            summary = summary[:87] + "..."
         link_path = f"{doc['folder']}/{doc['stem']}"
         lines.append(
-            f"| `{doc['date']}` | `{doc['folder']}` | [[{link_path}\\|{clean_title}]] | `{doc['filename']}` | {summary} |"
+            f"| `{doc['date']}` | `{doc['folder']}` | [[{link_path}\\|{clean_title}]] | `{doc['filename']}` |"
         )
     lines.append("")
     return lines
@@ -233,75 +230,54 @@ def build_korean_index(categories):
         "> [!TIP]",
         "> 🌐 **Language / 언어 선택**: **[🇰🇷 한국어 (현재 페이지)]** | **[🇺🇸 Switch to English (영문 전용 메인으로 이동)](./index_EN.md)**",
         "",
-        '> **"엔터프라이즈 인프라의 견고한 기반 위에 차세대 AI 혁신의 지평을 엽니다."**',
-        "> 본 디지털 가든은 17년 이상의 글로벌 데이터센터 및 인프라 운영 전문성(CDCP 인증)을 바탕으로, 실무 중심의 AI 통합 및 시스템 자동화 여정을 기록한 기술 지식 저장소입니다.",
-        "",
-        "<br>",
-        "",
-        "## 🛠️ 핵심 역량 (Core Competencies)",
-        "![IT Infrastructure](https://img.shields.io/badge/IT_Infrastructure-005A9C?style=for-the-badge&logo=server&logoColor=white)",
-        "![Kubernetes & K3s](https://img.shields.io/badge/Kubernetes_&_K3s-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)",
-        "![AI Agents & MLOps](https://img.shields.io/badge/AI_&_MLOps-FF9900?style=for-the-badge&logo=openai&logoColor=white)",
-        "![eBPF & Security](https://img.shields.io/badge/eBPF_&_ZeroTrust-1389FD?style=for-the-badge&logo=linux&logoColor=white)",
-        "![System Automation](https://img.shields.io/badge/System_Automation-3776AB?style=for-the-badge&logo=python&logoColor=white)",
+        "> 17년 이상의 글로벌 데이터센터·인프라 운영 경험을 바탕으로 AI 에이전트, 보안 아키텍처, 시스템 자동화를 기록하는 기술 디지털 가든입니다.",
         "",
         "---",
         "",
     ]
 
-    lines.extend(build_recent_table(categories, lang="KR", limit=8))
+    lines.extend(build_recent_table(categories, lang="KR", limit=5))
     lines.extend([
         "---",
         "",
-        "## 🔍 주요 하이라이트 (Quick Highlights)",
-        "| 분야 | 핵심 마일스톤 | 바로가기 |",
-        "| :--- | :--- | :--- |",
-        "| **Edge AI & eBPF SOC** | 32코어/192GB 스케일업, eBPF Cilium/Hubble 방화벽 & 텔레그램 SOC 관제 구축 | [[Edge_AI/14_ebpf_cilium_ai_firewall_and_telegram_soc|방화벽 & 텔레그램 관제 보고서]] |",
-        "| **AI Security & MLOps** | Shirudo AI 자율 방어, Zero-Trust Egress, Qwen2.5-3B SRE 파인튜닝 | [[AI_Security_&_MLOps/03_shirudo_ai_autonomous_defense_architecture|Shirudo AI 자율 방어]] |",
-        "| **AI Agent R&D** | OpenClaw 멀티에이전트 아키텍처, HIL 승인 체계, 일회용 브라우저 샌드박스 | [[openclaw/openclaw_Test_KR|OpenClaw 아키텍처 가이드]] |",
-        "| **DevOps & 웹 인프라** | Quartz 기술 블로그 배포, Prometheus & Grafana 실시간 관측 스택 구축 | [[Personal Website/05_Final_Completion_Report_KR|인프라 최종 완료 보고서]] |",
-        "| **업무 자동화 & 도구** | ITSM 티켓 자동 분석 툴 & PyMuPDF 개인정보 영구 파기 보안 편집기 | [[Excel_Analyzer/Project_Completion_Report_KR|엑셀 분석기]] · [[PDF_APPS/Project_Completion_Report_KR|PDF 보안 편집기]] |",
+        "## 📂 프로젝트 폴더 안내 (Folder Directory)",
+        "| 폴더 | 문서 수 | 설명 |",
+        "| :--- | :---: | :--- |",
+    ])
+
+    for folder, data in sorted(categories.items()):
+        kr_docs = data["KR"]
+        if not kr_docs:
+            continue
+        title, desc = CATEGORY_META_KR.get(folder, (folder, "기술 구현 및 아키텍처 문서"))
+        lines.append(f"| **{title}** (`{folder}/`) | {len(kr_docs)} | {desc} |")
+
+    lines.extend([
         "",
         "---",
         "",
-        "## 📂 기술 문서 카탈로그 (한국어 전용 목록)",
+        "## 📑 폴더별 전체 문서 목록 (펼쳐보기)",
         "",
     ])
 
     for folder, data in sorted(categories.items()):
-        title, desc = CATEGORY_META_KR.get(folder, (f"📁 {folder}", "기술 구현 및 아키텍처 문서"))
+        title, _ = CATEGORY_META_KR.get(folder, (f"📁 {folder}", ""))
         kr_docs = data["KR"]
         if not kr_docs:
             continue
 
-        lines.append(f"### {title}")
-        lines.append(f"> {desc}")
+        lines.append("<details>")
+        lines.append(f"<summary><strong>{title}</strong> — {len(kr_docs)}개 문서 (<code>{folder}/</code>)</summary>")
         lines.append("")
-
         for doc in kr_docs:
             clean_title = doc["title"].replace("[최종 완료 보고서]", "").strip()
             link_path = f"{folder}/{doc['stem']}"
-            lines.append(f"* [[{link_path}|{clean_title}]] (`{doc['filename']}` · `{doc['date']}`)")
-            if doc["desc"] and not doc["desc"].startswith("#"):
-                lines.append(f"  - *{doc['desc']}*")
-
+            lines.append(f"- [[{link_path}|{clean_title}]] (`{doc['filename']}` · `{doc['date']}`)")
+        lines.append("")
+        lines.append("</details>")
         lines.append("")
 
     lines.extend([
-        "---",
-        "",
-        "## 🗂️ 프로젝트 폴더 안내 (Folder Directory)",
-        "",
-    ])
-
-    for folder in sorted(categories.keys()):
-        title, desc = CATEGORY_META_KR.get(folder, (folder, "기술 문서"))
-        lines.append(f"- **{folder}/** → {desc}")
-
-    lines.extend([
-        "",
-        "<br>",
-        "",
         '<div align="center">',
         '  <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fdoc.chaeyul.uk&label=Total%20Views&labelColor=%23555555&countColor=%23005a9c&style=flat" alt="Views" />',
         "</div>",
@@ -320,75 +296,54 @@ def build_english_index(categories):
         "> [!TIP]",
         "> 🌐 **Language Selector**: **[🇰🇷 한국어 버전으로 이동 (Switch to Korean)](./index.md)** | **[🇺🇸 English (Current Page)]**",
         "",
-        '> **"Building the new frontier of AI innovation upon the solid foundation of enterprise infrastructure."**',
-        "> This digital garden documents my journey in practical AI integration and system automation, viewed through the lens of a CDCP-certified global data center and infrastructure operations expert with over 17 years of experience.",
-        "",
-        "<br>",
-        "",
-        "## 🛠️ Core Competencies",
-        "![IT Infrastructure](https://img.shields.io/badge/IT_Infrastructure-005A9C?style=for-the-badge&logo=server&logoColor=white)",
-        "![Kubernetes & K3s](https://img.shields.io/badge/Kubernetes_&_K3s-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)",
-        "![AI Agents & MLOps](https://img.shields.io/badge/AI_&_MLOps-FF9900?style=for-the-badge&logo=openai&logoColor=white)",
-        "![eBPF & Security](https://img.shields.io/badge/eBPF_&_ZeroTrust-1389FD?style=for-the-badge&logo=linux&logoColor=white)",
-        "![System Automation](https://img.shields.io/badge/System_Automation-3776AB?style=for-the-badge&logo=python&logoColor=white)",
+        "> A technical digital garden documenting AI agents, security architecture, and system automation from 17+ years of enterprise infrastructure experience.",
         "",
         "---",
         "",
     ]
 
-    lines.extend(build_recent_table(categories, lang="EN", limit=8))
+    lines.extend(build_recent_table(categories, lang="EN", limit=5))
     lines.extend([
         "---",
         "",
-        "## 🔍 Quick Highlights",
-        "| Core Domain | Key Operational Milestone | Direct Link |",
-        "| :--- | :--- | :--- |",
-        "| **Edge AI & eBPF SOC** | K3s 32C/192GB Scale-up, eBPF Cilium/Hubble L3-L7 Firewall & Telegram SOC | [[Edge_AI/14_ebpf_cilium_ai_firewall_and_telegram_soc_EN|Security SOC Report]] |",
-        "| **AI Security & MLOps** | Automated OS/Container Remediation & Real-time Telegram Agent Control | [[AI_Security_&_MLOps/01_os_vulnerability_analysis_and_remediation_EN|Vulnerability Remediation]] |",
-        "| **AI Agent R&D** | OpenClaw Multi-Agent Architecture with HIL Approvals & Disposable Browser Sandbox | [[openclaw/openclaw_Test|OpenClaw Architecture Guide]] |",
-        "| **DevOps & Digital Garden** | Quartz Digital Garden with Prometheus & Grafana Monitoring Stack | [[Personal Website/05_Final_Completion_Report_EN|Final Completion Report]] |",
-        "| **Automation & Tooling** | High-speed Excel Data Analyzer & PyMuPDF Security Redaction Desktop App | [[Excel_Analyzer/Project_Completion_Report_EN|Excel Analyzer]] · [[PDF_APPS/Project_Completion_Report_EN|PDF Utility]] |",
+        "## 📂 Workspace Directory Overview",
+        "| Folder | Docs | Description |",
+        "| :--- | :---: | :--- |",
+    ])
+
+    for folder, data in sorted(categories.items()):
+        en_docs = data["EN"]
+        if not en_docs:
+            continue
+        title, desc = CATEGORY_META_EN.get(folder, (folder, "Technical Documentation"))
+        lines.append(f"| **{title}** (`{folder}/`) | {len(en_docs)} | {desc} |")
+
+    lines.extend([
         "",
         "---",
         "",
-        "## 📂 Technical Notes & Knowledge Catalog (English)",
+        "## 📑 Full Document Catalog (Expandable)",
         "",
     ])
 
     for folder, data in sorted(categories.items()):
-        title, desc = CATEGORY_META_EN.get(folder, (f"📁 {folder}", "Technical Documentation"))
+        title, _ = CATEGORY_META_EN.get(folder, (f"📁 {folder}", ""))
         en_docs = data["EN"]
         if not en_docs:
             continue
 
-        lines.append(f"### {title}")
-        lines.append(f"> {desc}")
+        lines.append("<details>")
+        lines.append(f"<summary><strong>{title}</strong> — {len(en_docs)} docs (<code>{folder}/</code>)</summary>")
         lines.append("")
-
         for doc in en_docs:
             clean_title = doc["title"].replace("[최종 완료 보고서]", "").strip()
             link_path = f"{folder}/{doc['stem']}"
-            lines.append(f"* [[{link_path}|{clean_title}]] (`{doc['filename']}` · `{doc['date']}`)")
-            if doc["desc"] and not doc["desc"].startswith("#"):
-                lines.append(f"  - *{doc['desc']}*")
-
+            lines.append(f"- [[{link_path}|{clean_title}]] (`{doc['filename']}` · `{doc['date']}`)")
+        lines.append("")
+        lines.append("</details>")
         lines.append("")
 
     lines.extend([
-        "---",
-        "",
-        "## 🗂️ Workspace Directory Overview",
-        "",
-    ])
-
-    for folder in sorted(categories.keys()):
-        title, desc = CATEGORY_META_EN.get(folder, (folder, "Technical Documentation"))
-        lines.append(f"- **{folder}/** → {desc}")
-
-    lines.extend([
-        "",
-        "<br>",
-        "",
         '<div align="center">',
         '  <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fdoc.chaeyul.uk&label=Total%20Views&labelColor=%23555555&countColor=%23005a9c&style=flat" alt="Views" />',
         "</div>",
