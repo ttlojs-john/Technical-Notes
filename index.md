@@ -11,12 +11,12 @@
 
 ## 🆕 최신 게시물 (Recent Updates)
 
+- **[[AI_Security_&_MLOps/02_telegram_message_interaction_and_agent_control|📱 02. 텔레그램 메세지 인터랙션 및 실시간 작업 관제 엔진 개발 가이드 (Telegram Message Interaction & Realtime Agent Control)]]**
+  - `2026-12-14` · `AI_Security_&_MLOps/` · `02_telegram_message_interaction_and_agent_control.md`
+- **[[AI_Security_&_MLOps/01_os_vulnerability_analysis_and_remediation|🛡️ 01. OS 및 컨테이너 취약점 정밀 분석 및 원클릭 자동 조치 시스템 구축 가이드 (OS & Container Vulnerability Analysis & Automated Remediation)]]**
+  - `2026-12-14` · `AI_Security_&_MLOps/` · `01_os_vulnerability_analysis_and_remediation.md`
 - **[[Edge_AI/16_admin_console_mfa_google_otp_authentication|🔐 16. 관리자 웹 콘솔 Google OTP (MFA) 2단계 인증 구축 및 운영 가이드]]**
   - `2026-12-12` · `Edge_AI/` · `16_admin_console_mfa_google_otp_authentication.md`
-- **[[AI_Security_&_MLOps/02_telegram_message_interaction_and_agent_control|📱 02. 텔레그램 메세지 인터랙션 및 실시간 작업 관제 엔진 개발 가이드 (Telegram Message Interaction & Realtime Agent Control)]]**
-  - `2026-12-12` · `AI_Security_&_MLOps/` · `02_telegram_message_interaction_and_agent_control.md`
-- **[[AI_Security_&_MLOps/01_os_vulnerability_analysis_and_remediation|🛡️ 01. OS 및 컨테이너 취약점 정밀 분석 및 원클릭 자동 조치 시스템 구축 가이드 (OS & Container Vulnerability Analysis & Automated Remediation)]]**
-  - `2026-12-12` · `AI_Security_&_MLOps/` · `01_os_vulnerability_analysis_and_remediation.md`
 - **[[AI_Security_&_MLOps/06_hybrid_threat_intelligence_airgapped_rag_assessment|🛡️ 06. 외부 AI 위협 요약과 에어갭 RAG 취약점 평가 (Hybrid Threat Intelligence)]]**
   - `2026-12-08` · `AI_Security_&_MLOps/` · `06_hybrid_threat_intelligence_airgapped_rag_assessment.md`
 - **[[AI_Security_&_MLOps/05_qwen25_3b_windows_sre_qlora_finetuning|🤖 05. Qwen2.5-3B로 만드는 Windows SRE 트러블슈팅 모델 (Windows SRE QLoRA Fine-Tuning)]]**
@@ -52,8 +52,8 @@
 <details>
 <summary><strong>🛡️ AI 보안 & MLOps 엔지니어링 (AI Security & MLOps)</strong> — 6개 문서 (<code>AI_Security_&_MLOps/</code>)</summary>
 
-- [[AI_Security_&_MLOps/01_os_vulnerability_analysis_and_remediation|🛡️ 01. OS 및 컨테이너 취약점 정밀 분석 및 원클릭 자동 조치 시스템 구축 가이드 (OS & Container Vulnerability Analysis & Automated Remediation)]] (`01_os_vulnerability_analysis_and_remediation.md` · `2026-12-12`)
-- [[AI_Security_&_MLOps/02_telegram_message_interaction_and_agent_control|📱 02. 텔레그램 메세지 인터랙션 및 실시간 작업 관제 엔진 개발 가이드 (Telegram Message Interaction & Realtime Agent Control)]] (`02_telegram_message_interaction_and_agent_control.md` · `2026-12-12`)
+- [[AI_Security_&_MLOps/01_os_vulnerability_analysis_and_remediation|🛡️ 01. OS 및 컨테이너 취약점 정밀 분석 및 원클릭 자동 조치 시스템 구축 가이드 (OS & Container Vulnerability Analysis & Automated Remediation)]] (`01_os_vulnerability_analysis_and_remediation.md` · `2026-12-14`)
+- [[AI_Security_&_MLOps/02_telegram_message_interaction_and_agent_control|📱 02. 텔레그램 메세지 인터랙션 및 실시간 작업 관제 엔진 개발 가이드 (Telegram Message Interaction & Realtime Agent Control)]] (`02_telegram_message_interaction_and_agent_control.md` · `2026-12-14`)
 - [[AI_Security_&_MLOps/03_shirudo_ai_autonomous_defense_architecture|🛡️ 03. 폐쇄망 On-Premise 환경을 위한 AI 자율 방어 아키텍처: Shirudo]] (`03_shirudo_ai_autonomous_defense_architecture.md` · `2026-12-04`)
 - [[AI_Security_&_MLOps/04_zero_trust_egress_security_architecture|🌐 04. 제로 트러스트 Egress 통제: 내부 서버의 인터넷 출구를 좁히기 (Zero-Trust Egress Security Architecture)]] (`04_zero_trust_egress_security_architecture.md` · `2026-12-08`)
 - [[AI_Security_&_MLOps/05_qwen25_3b_windows_sre_qlora_finetuning|🤖 05. Qwen2.5-3B로 만드는 Windows SRE 트러블슈팅 모델 (Windows SRE QLoRA Fine-Tuning)]] (`05_qwen25_3b_windows_sre_qlora_finetuning.md` · `2026-12-08`)
